@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a8254125ba7b144dad696af29259be0, type: 3}
+  m_Name: Item IcePack
+  m_EditorClassIdentifier: 
+  itemName: "\uC5BC\uC74C\uD329"
+  description: "1\uCD08\uB2F9 \uCCB4\uC628 -1"
+  icon: {fileID: 1268321048, guid: f38e1db2251a9ac4d8c180bc40aa56d2, type: 3}
+  price: 50
+  isStackable: 0
+  maxStackAmount: 1
+  itemType: 1
+  healAmount: 0

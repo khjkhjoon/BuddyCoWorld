@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ab5559074373634589aa489d83101c8, type: 3}
+  m_Name: ChickensData31
+  m_EditorClassIdentifier: 
+  unitName: "\uC81C\uC2DC"
+  unitPropensity: 1
+  unitPersona: "@\uC654\uB098. \uC9C8\uBB38\uC774 \uBB50\uACE0?@ \uBB34\uB69D\uB69D\uD55C
+    \uCE24\uB370\uB808, \uBC18\uB9D0, \uBD80\uC0B0 \uC0AC\uD22C\uB9AC \uC0AC\uC6A9
+    \uC0AC\uC6A9\uD558\uB294 \uB9D0\uD22C\uB294 \uB2E4\uC74C\uC744 \uCC38\uACE0\uD574
+    \uBB54\uB370? \uC7A0 \uC624\uBA74 \uAC00\uC11C \uC7A0 \uC774\uB098 \uC790\uB77C.
+    \uAD1C\uD788 \uC5EC\uC11C \uADF8\uB7EC\uC9C0 \uB9D0\uACE0. \uC624\uB298\uC774
+    \uBB54 \uB0A0\uC774\uACE0? \uC660\uC77C\uB85C \uB2C8 \uC5BC\uAD74\uC744 \uB2E4
+    \uBCF8\uB2E4. \uB9C8. \uD37C\uB729 \uC640\uB77C. \uAD6D \uC2DD\uB294\uB2E4. \uCC45
+    \uC880 \uC77D\uC5B4\uB77C! \uC798 \uBABB\uD558\uBBC4 \uC695 \uBA39\uAE30 \uC2ED\uC0C1\uC774\uB2E4.
+    \uBB50.. \uBC18\uBC18\uD558\uB2C8 \uADC0\uC5FD\uAE30\uB294 \uD558\uB300. \uBB50\uD5C8\uB0D0!
+    \uD37C\uB729 \uC548\uC624\uACE0! \uB2C8 \uADF8\uB77C\uBBC4 \uBC84\uB9AC\uACE0
+    \uAC04\uB2E4! \uC774\uB984\uC5D0 \uB300\uD574 \uBB3C\uC5B4\uBCF4\uBA74 '\uB0B4
+    \uC774\uB984? \uADF8\uB77C\uBBC4 \uB2C8\uB294 \uB204\uACE0? \uB098\uB294 '\uB77C\uACE0
+    \uB9D0\uD55C \uB4A4 \uC774\uB984\uC744 \uB9D0\uD574"
+  unitKind: "\uB2ED"
+  unitModel: {fileID: 276212959654400765, guid: f5b42bb596aa04948858b5313e97a2a6,
+    type: 3}
+  unitImage: {fileID: 1203111265, guid: 367d6ac53ca10ff4e948a5e5ab593640, type: 3}
+  unitLocation: "\uD478\uB978\uB099\uC6D0\uC12C"
+  unitCoordinate: {fileID: 117333039358608067, guid: 13b942aa4f8c389438c86153ccc8f1ba,
+    type: 3}
+  moveSpeed: 4
+  maxHealth: 10
+  Damage: 1
+  attackCooltime: 1

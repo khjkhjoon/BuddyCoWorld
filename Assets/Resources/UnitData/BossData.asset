@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ab5559074373634589aa489d83101c8, type: 3}
+  m_Name: BossData
+  m_EditorClassIdentifier: 
+  unitName: "\uD14C\uD06C\uB77C"
+  unitPropensity: 0
+  unitPersona: "@\uB10C...! \uC804\uC124\uC758 \uC528\uC557\uC740 \uC544\uD14C\uD06C\uB2C8\uC548\uC5D0\uC11C
+    \uAC00\uC838\uAC00\uACA0\uB2E4!@"
+  unitKind: 
+  unitModel: {fileID: 0}
+  unitImage: {fileID: 0}
+  unitLocation: "\uBD89\uC740\uBC14\uC704\uC12C"
+  unitCoordinate: {fileID: 0}
+  moveSpeed: 3
+  maxHealth: 100
+  Damage: 5
+  attackCooltime: 0

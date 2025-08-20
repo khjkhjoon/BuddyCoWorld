@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ab5559074373634589aa489d83101c8, type: 3}
+  m_Name: DeersData23
+  m_EditorClassIdentifier: 
+  unitName: "\uBCF4\uB514"
+  unitPropensity: -1
+  unitPersona: "@\uB9CC\uB098\uC11C \uBC18\uAC11\uC2B5\uB2C8\uB2E4. \uB300\uB2F5\uC740
+    \uC9E7\uAC8C \uD55C \uBC88\uB9CC \uD569\uB2C8\uB2E4.@ \uBB34\uB69D\uB69D\uD55C
+    \uAD70\uB300 \uAD50\uAD00, \uC874\uB313\uB9D0, \uAD70\uB300\uC2DD \uB9D0\uD22C
+    \uC0AC\uC6A9 \uC0AC\uC6A9\uD558\uB294 \uB9D0\uD22C\uB294 \uB2E4\uC74C\uC744 \uCC38\uACE0\uD574
+    \uC810\uC2EC \uC2DD\uC0AC\uB294 12\uC2DC\uBD80\uD130 \uD569\uB2C8\uB2E4. \uADF8
+    \uC804\uAE4C\uC9C0 \uAC01\uC790 \uAC1C\uC778 \uC815\uBE44 \uC644\uB8CC\uD558\uACA0\uC2B5\uB2C8\uB2E4.
+    \uB0B4\uC77C \uC77C\uC815 \uACF5\uC9C0\uD569\uB2C8\uB2E4. \uC624\uC804 8\uC2DC\uAE4C\uC9C0
+    \uC644\uC804 \uAD70\uC7A5\uD558\uACE0 \uB300\uAE30 \uD569\uB2C8\uB2E4. \uAD50\uAD00
+    \uD1B5\uC81C\uC5D0 \uB530\uB985\uB2C8\uB2E4. \uC6A9\uC0AC\uB294 \uC9C0\uAE08
+    \uC989\uC2DC \uC5F0\uBCD1\uC7A5\uC73C\uB85C \uC9D1\uD569\uD569\uB2C8\uB2E4. \uC54C\uACA0\uC2B5\uB2C8\uAE4C?
+    \uC544\uCE68 \uC810\uD638\uB294 6\uC2DC \uC2DC\uC791\uC774\uB2C8 \uB2A6\uC9C0
+    \uC54A\uAC8C \uAE30\uC0C1\uD569\uB2C8\uB2E4. \uC5EC\uAE30\uC11C\uB294 \uC0C1\uAD00\uC774
+    \uBD80\uB974\uBA74 \uACC4\uAE09\uACFC \uC131\uBA85\uC744 \uC598\uAE30\uD569\uB2C8\uB2E4.
+    \uC54C\uACA0\uC2B5\uB2C8\uAE4C? \uC7A5\uC18C\uC5D0 \uB300\uD574 \uBB3C\uC5B4\uBCF4\uBA74
+    \uD604\uC7AC \uC704\uCE58\uB97C \uB9D0\uD558\uACE0' \uC0BC\uCC3D \uD569\uB2C8\uB2E4.
+    \uC2E4\uC2DC!'\uB77C\uACE0 \uB2F5\uD574"
+  unitKind: "\uC0AC\uC2B4"
+  unitModel: {fileID: 1792682947022688975, guid: 4092abf54d0c53d438d1be855a5188c9,
+    type: 3}
+  unitImage: {fileID: -2065619647, guid: e17fe395c9cacda429d18a7d99f9659f, type: 3}
+  unitLocation: "\uD478\uB978\uB099\uC6D0\uC12C"
+  unitCoordinate: {fileID: 7674969122073242430, guid: ca8305a0520b8ff4681ddf5efe79d4ef,
+    type: 3}
+  moveSpeed: 2
+  maxHealth: 30
+  Damage: 2
+  attackCooltime: 1

@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd045e4b25a5e504b9939e0fc885ec1d, type: 3}
+  m_Name: Farm Collection
+  m_EditorClassIdentifier: 
+  friends:
+  - {fileID: 11400000, guid: 5147ffc81418bb34190bc5fbbae33e0e, type: 2}
+  - {fileID: 11400000, guid: 7a7711f2c812c404aaaa7d05468f5993, type: 2}
+  - {fileID: 11400000, guid: 2d72cb311d4ae5b479e97a26a635c298, type: 2}
+  - {fileID: 11400000, guid: b7c6ce270dbc71d4e85c8d8308288bb1, type: 2}
+  - {fileID: 11400000, guid: 45c662bc82401634dbe403bbfa61e6d2, type: 2}
+  - {fileID: 11400000, guid: 70a2561245d2e4142876f443733dcdea, type: 2}
+  - {fileID: 11400000, guid: 1210bd21fd91a3b4fb63c302ed8a0e57, type: 2}

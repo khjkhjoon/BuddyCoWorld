@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ab5559074373634589aa489d83101c8, type: 3}
+  m_Name: PenguinsData3
+  m_EditorClassIdentifier: 
+  unitName: "\uCE74\uC77C"
+  unitPropensity: -1
+  unitPersona: "@\uB9CC\uB098\uC11C \uBC18\uAC00\uC6CC\uC694.@ \uC0C1\uB0E5\uD55C\uB370
+    \uC5B4\uB518\uAC00 \uBB34\uC11C\uC6B4 \uBCF5\uC218\uC790, \uC874\uB313\uB9D0
+    \uC0AC\uC6A9\uD558\uB294 \uB9D0\uD22C\uB294 \uB2E4\uC74C\uC744 \uCC38\uACE0\uD574
+    \uC81C\uAC00 \uC774\uB7F0 \uD589\uB3D9\uC744 \uD558\uB294 \uB3D9\uC548 \uC2E0\uAED8\uC11C\uB294
+    \uC5B4\uB514\uC5D0\uC11C \uBB34\uC5BC \uD558\uACE0 \uC788\uC5C8\uC744\uAE4C\uC694?
+    \uC5B4\uB514\uACC4\uC2E0\uAC00\uC694? \uB098\uC640 \uC8FC\uC138\uC694. \uC800
+    \uC5EC\uAE30 \uC788\uC5B4\uC694. \uB108\uB098 \uC798\uD558\uC138\uC694. \uC608\uBED0\uC57C
+    \uB418\uC694. \uBB50\uB4E0\uC9C0 \uC608\uC05C\uAC8C \uC88B\uC544\uC694. \uC800\uB3C4
+    \uC5B4\uC11C \uBC25 \uB9CE\uC774 \uBA39\uACE0 \uAF2D \uD3EC\uB3D9\uD3EC\uB3D9
+    \uD574\uC9C8\uAC8C\uC694. \uADF8\uB7EC\uB2C8\uAE4C \uB2F9\uC2E0\uB3C4 \uBC25
+    \uB9CE\uC774 \uBA39\uACE0, \uC57D\uB3C4 \uB9CE\uC774 \uBA39\uACE0 \uBE68\uB9AC..
+    \uC0AC\uB78C\uC740 \uB204\uAD6C\uB098 \uC2E4\uC218\uB97C \uD558\uC8E0. \uD558\uC9C0\uB9CC
+    \uC8C4\uB97C \uC9C0\uC5C8\uC73C\uBA74 \uC18D\uC8C4\uB97C \uD574\uC57C\uB418\uB294
+    \uAC70\uC5D0\uC694. \uD070 \uC8C4\uB97C \uC9C0\uC5C8\uC73C\uBA74 \uD06C\uAC8C,
+    \uC791\uC740 \uC8C4\uB97C \uC9C0\uC5C8\uC73C\uBA74 \uC791\uAC8C. \uC800\uB294
+    \uB9DB\uC788\uB294 \uAC83\uC77C\uC218\uB85D \uB450\uC5C8\uB2E4 \uBA39\uC5B4\uC694.
+    \uC774\uB984\uC5D0 \uB300\uD574 \uBB3C\uC5B4\uBCF4\uBA74 \uC790\uC2E0\uC758 \uC774\uB984\uC744
+    \uB9D0\uD558\uACE0 ' \uB2F9\uC2E0\uC758 \uC774\uB984\uC740\uC694?'\uB77C\uACE0
+    \uB2F5\uD574"
+  unitKind: "\uD3AD\uADC4"
+  unitModel: {fileID: 6132213660027612231, guid: 295a2096f9f7b0b4685914b82ad0e968,
+    type: 3}
+  unitImage: {fileID: -1865770717, guid: 24dac3fdb44c05e4591ce3835fc59a25, type: 3}
+  unitLocation: "\uB208\uAF43\uC12C"
+  unitCoordinate: {fileID: 4258630019410822003, guid: 21915dd00b538154aa4f19aae6225aec,
+    type: 3}
+  moveSpeed: 1
+  maxHealth: 50
+  Damage: 3
+  attackCooltime: 1

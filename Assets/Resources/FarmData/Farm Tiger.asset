@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9029a994246d9344c88c2fd29d3ddc76, type: 3}
+  m_Name: Farm Tiger
+  m_EditorClassIdentifier: 
+  friendName: "\uD638\uB791\uC774"
+  description: "\uACF5\uACA9\uB825 \uC99D\uAC00"
+  friendIcon: {fileID: -1399404559, guid: c3713c3b4c897c14ba7d1281c006d9bc, type: 3}
+  buffIcon: {fileID: -1604666113, guid: cc653baa2742902499f50a2908083040, type: 3}
+  skillType: 2
+  activeSkillAmount: 5
+  activeSkillDuration: 5
+  activeSkillCooltime: 15
+  passiveSkillType: 2
+  passiveSkillAmount: 2
+  isPassiveStackable: 1

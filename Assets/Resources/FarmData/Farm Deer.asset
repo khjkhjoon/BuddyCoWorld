@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9029a994246d9344c88c2fd29d3ddc76, type: 3}
+  m_Name: Farm Deer
+  m_EditorClassIdentifier: 
+  friendName: "\uC0AC\uC2B4"
+  description: "\uC774\uB3D9\uC18D\uB3C4 \uC99D\uAC00"
+  friendIcon: {fileID: -2065619647, guid: e17fe395c9cacda429d18a7d99f9659f, type: 3}
+  buffIcon: {fileID: -614810761, guid: 4dc40e3d743158349926bf965b8f8f9e, type: 3}
+  skillType: 3
+  activeSkillAmount: 1
+  activeSkillDuration: 5
+  activeSkillCooltime: 10
+  passiveSkillType: 3
+  passiveSkillAmount: 1
+  isPassiveStackable: 1

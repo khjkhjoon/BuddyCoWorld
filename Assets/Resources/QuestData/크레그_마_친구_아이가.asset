@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6b0f8efad136f64a93ee5ef29067887, type: 3}
+  m_Name: "\uD06C\uB808\uADF8_\uB9C8_\uCE5C\uAD6C_\uC544\uC774\uAC00"
+  m_EditorClassIdentifier: 
+  questID: "\uD06C\uB808\uADF8_\uB9C8_\uCE5C\uAD6C_\uC544\uC774\uAC00"
+  questName: "\uB9C8 \uCE5C\uAD6C \uC544\uC774\uAC00"
+  questDescription: "\uC0DD\uC120 \uC218\uC9D1\uD558\uAE30"
+  questGiverID: "\uD06C\uB808\uADF8"
+  questReceiverID: "\uD06C\uB808\uADF8"
+  questStartDialogue: "\u2026\uB0A8\uC0AC\uC2A4\uB7FD\uAC8C \uBB58 \uADF8\uB7F0\uAC78
+    \uB9D0\uB85C \uD558\uB0D0. \uC0DD\uC120 4\uAC1C \uAC00\uC838\uB2E4 \uB3C4. \uADF8\uB7FC
+    \uD574\uC904\uAC8C."
+  questInProgressDialogue: "\u2026\uB0A8\uC0AC\uC2A4\uB7FD\uAC8C \uBB58 \uADF8\uB7F0\uAC78
+    \uB9D0\uB85C \uD558\uB0D0. \uC0DD\uC120 4\uAC1C \uAC00\uC838\uB2E4 \uB3C4. \uADF8\uB7FC
+    \uD574\uC904\uAC8C."
+  questCompletedDialogue: "\uD558\uB780\uB2E4\uACE0 \uC9C4\uC9DC \uD574\uC624\uB098.
+    \uADF8\uB7F0\uAC70 \uC548\uD574\uB3C4 \uB41C\uB2E4. \uAC00\uC838\uB2E4 \uC900
+    \uAC74 \uC5EC\uB2E4\uB46C\uB77C.. \uCE5C\uAD6C\uC57C."
+  targetID: "\uC0DD\uC120"
+  requiredAmount: 4
+  friendReward: 1
